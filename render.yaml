@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: captionx-ai
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: STT_API_KEY
+        sync: false
